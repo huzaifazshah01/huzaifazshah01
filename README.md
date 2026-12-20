@@ -11,13 +11,7 @@
   <a href="https://github.com/huzaifazshah01?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=huzaifazshah01&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=huzaifazshah01&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=light" alt="Repositories" height="32"></picture></a>
 </p>
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=huzaifazshah01&amp;skin=blueprint-cad&amp;n=1&amp;c=3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=huzaifazshah01&amp;skin=blueprint-cad&amp;n=1&amp;c=3&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
-</p>
 
-<p>
-  <a href="https://github.com/huzaifazshah01/banking-system"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=huzaifazshah01&amp;skin=blueprint-cad&amp;i=0&amp;r=banking-system&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=huzaifazshah01&amp;skin=blueprint-cad&amp;i=0&amp;r=banking-system&amp;mode=light" alt="banking-system" width="49%"></picture></a>&nbsp;<a href="https://github.com/huzaifazshah01/portfolio-huzaifa"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=huzaifazshah01&amp;skin=blueprint-cad&amp;i=1&amp;r=portfolio-huzaifa&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=huzaifazshah01&amp;skin=blueprint-cad&amp;i=1&amp;r=portfolio-huzaifa&amp;mode=light" alt="portfolio-huzaifa" width="49%"></picture></a>
-</p>
 
 <p>
   <a href="https://github.com/huzaifazshah01/huzaifa-zahid-shah-assignment"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=huzaifazshah01&amp;skin=blueprint-cad&amp;i=2&amp;r=huzaifa-zahid-shah-assignment&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=huzaifazshah01&amp;skin=blueprint-cad&amp;i=2&amp;r=huzaifa-zahid-shah-assignment&amp;mode=light" alt="huzaifa-zahid-shah-assignment" width="49%"></picture></a>
