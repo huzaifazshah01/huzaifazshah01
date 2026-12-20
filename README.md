@@ -1,66 +1,34 @@
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=huzaifazshah01"><img src="https://www.gitskins.com/api/section/hero?username=huzaifazshah01&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F158118730%3Fu%3Dd50c8d6a3f2f248cfabdd45c6e53604f6797926c%26v%3D4" alt="huzaifazshah01 hero visual" /></a>
+<p>
+  <a href="https://huzaifa-shah-portfolio.vercel.app">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=huzaifazshah01&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F158118730%3Fu%3Dd50c8d6a3f2f248cfabdd45c6e53604f6797926c%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=huzaifazshah01&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F158118730%3Fu%3Dd50c8d6a3f2f248cfabdd45c6e53604f6797926c%26v%3D4&amp;mode=light" alt="huzaifazshah01 — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
 </p>
 
-<p align="center"><b>Huzaifa Zahid Shah</b> · Frontend or full-stack engineer<br/><sub>I am Huzaifa Zahid Shah, a computer engineering student with a good foundation in Python, React.js, Next.js, MySQL, FastAPI, and Node.js.</sub></p>
-
-<p align="center"><a href="https://github.com/huzaifazshah01">GitHub</a> · <a href="https://huzaifa-shah-portfolio.vercel.app">Website</a></p>
-
-<details open>
-<summary><b>📌 Top projects</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=huzaifazshah01&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F158118730%3Fu%3Dd50c8d6a3f2f248cfabdd45c6e53604f6797926c%26v%3D4" alt="huzaifazshah01 projects visual" />
+<p>
+  <a href="https://huzaifa-shah-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=huzaifazshah01&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=huzaifazshah01&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=light" alt="huzaifa-shah-portfolio.vercel.app" height="32"></picture></a>
+  <a href="https://github.com/huzaifazshah01"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=huzaifazshah01&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=huzaifazshah01&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=light" alt="@huzaifazshah01" height="32"></picture></a>
+  <a href="https://github.com/huzaifazshah01/banking-system"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=huzaifazshah01&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=banking-system&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=huzaifazshah01&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=banking-system&amp;mode=light" alt="banking-system" height="32"></picture></a>
+  <a href="https://github.com/huzaifazshah01?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=huzaifazshah01&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=huzaifazshah01&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=light" alt="Repositories" height="32"></picture></a>
 </p>
 
-- [banking-system](https://github.com/huzaifazshah01/banking-system) · ★ 0
-- [huzaifazshah01](https://github.com/huzaifazshah01/huzaifazshah01) · ★ 0
-- [portfolio-huzaifa](https://github.com/huzaifazshah01/portfolio-huzaifa) · ★ 0
-- [huzaifa-zahid-shah-assignment](https://github.com/huzaifazshah01/huzaifa-zahid-shah-assignment) · ★ 0
-
-</details>
-
-<details>
-<summary><b>🧰 Stack</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=huzaifazshah01&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F158118730%3Fu%3Dd50c8d6a3f2f248cfabdd45c6e53604f6797926c%26v%3D4" alt="huzaifazshah01 stack visual" />
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=huzaifazshah01&amp;skin=blueprint-cad&amp;n=1&amp;c=3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=huzaifazshah01&amp;skin=blueprint-cad&amp;n=1&amp;c=3&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
 </p>
 
-</details>
-
-<details>
-<summary><b>📊 By the numbers</b></summary>
-<br/>
-
-<b>4</b> public repositories, <b>0</b> stars, <b>299</b> contributions in the last year, a longest streak of <b>9</b> days and <b>0</b> followers.
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=huzaifazshah01&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F158118730%3Fu%3Dd50c8d6a3f2f248cfabdd45c6e53604f6797926c%26v%3D4" alt="huzaifazshah01 stats visual" />
+<p>
+  <a href="https://github.com/huzaifazshah01/banking-system"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=huzaifazshah01&amp;skin=blueprint-cad&amp;i=0&amp;r=banking-system&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=huzaifazshah01&amp;skin=blueprint-cad&amp;i=0&amp;r=banking-system&amp;mode=light" alt="banking-system" width="49%"></picture></a>&nbsp;<a href="https://github.com/huzaifazshah01/portfolio-huzaifa"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=huzaifazshah01&amp;skin=blueprint-cad&amp;i=1&amp;r=portfolio-huzaifa&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=huzaifazshah01&amp;skin=blueprint-cad&amp;i=1&amp;r=portfolio-huzaifa&amp;mode=light" alt="portfolio-huzaifa" width="49%"></picture></a>
 </p>
 
-</details>
-
-<details>
-<summary><b>🟩 Activity</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=huzaifazshah01&theme=neon" alt="huzaifazshah01 contribution activity" />
+<p>
+  <a href="https://github.com/huzaifazshah01/huzaifa-zahid-shah-assignment"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=huzaifazshah01&amp;skin=blueprint-cad&amp;i=2&amp;r=huzaifa-zahid-shah-assignment&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=huzaifazshah01&amp;skin=blueprint-cad&amp;i=2&amp;r=huzaifa-zahid-shah-assignment&amp;mode=light" alt="huzaifa-zahid-shah-assignment" width="49%"></picture></a>
 </p>
 
-</details>
-
-<details>
-<summary><b>👋 Say hello</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=huzaifazshah01&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F158118730%3Fu%3Dd50c8d6a3f2f248cfabdd45c6e53604f6797926c%26v%3D4" alt="huzaifazshah01 social visual" />
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=huzaifazshah01&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=huzaifazshah01&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
 </p>
 
-</details>
+<p>
+  <a href="https://github.com/huzaifazshah01"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=huzaifazshah01&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=huzaifazshah01&amp;skin=blueprint-cad&amp;mode=light" alt="huzaifazshah01's contribution space shooter" width="100%"></picture></a>
+</p>
 
-<p align="center"><sub>Huzaifa Zahid Shah · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=huzaifazshah01">GitSkins</a></sub></p>
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=huzaifazshah01">GitSkins</a></sub>
